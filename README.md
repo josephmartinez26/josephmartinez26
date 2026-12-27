@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" width="100%" alt="Joseph Martínez, machine learning y full stack. Animación de una red neuronal que aprende a separar dos espirales de puntos.">
 </picture>
 
-<sub>Esta red neuronal es real: 2 entradas, dos capas de 6 neuronas y 1 salida. La animación muestra sus pesos mientras aprende a separar dos espirales.</sub>
+<sub>Esta red neuronal es real: 2 entradas, dos capas de 6 neuronas y 1 salida. La animación muestra sus pesos, su error y su frontera de decisión mientras aprende a separar dos espirales.</sub>
 
 Estudio **Ingeniería de Sistemas** en la Universidad del Sinú, en Colombia. Construyo aplicaciones completas, de la base de datos a la app móvil, y ahora me enfoco en **machine learning y deep learning** con Python.
 
@@ -12,7 +12,7 @@ Estudio **Ingeniería de Sistemas** en la Universidad del Sinú, en Colombia. Co
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://green-vision-amber.vercel.app"><img src="assets/greenvision-inicio.webp" width="100%" alt="Portada de GreenVision"></a>
+<a href="https://green-vision-amber.vercel.app"><img src="assets/greenvision.webp" width="100%" alt="GreenVision: portada y pronóstico de agua del Bajo Sinú"></a>
 <h3>GreenVision</h3>
 <p>Vigila tres humedales de Córdoba, Colombia, con satélites, un pronóstico de agua y reportes de la comunidad.</p>
 <ul>
@@ -24,7 +24,7 @@ Estudio **Ingeniería de Sistemas** en la Universidad del Sinú, en Colombia. Co
 <p><a href="https://green-vision-amber.vercel.app"><b>Ver la plataforma</b></a> · <a href="https://greenvision-production-580573e3.up.railway.app/docs">API</a></p>
 </td>
 <td width="50%" valign="top">
-<img src="assets/uscoin.webp" width="100%" alt="Billetera de U$Coin con el saldo de un estudiante de ejemplo">
+<img src="assets/uscoin.webp" width="100%" alt="Billetera de U$Coin en computador y celular, con el saldo de un estudiante de ejemplo">
 <h3>U$Coin</h3>
 <p>Billetera digital para el campus de la Universidad del Sinú, con web y app móvil. En preparación para su piloto.</p>
 <ul>
@@ -57,7 +57,7 @@ Estudio **Ingeniería de Sistemas** en la Universidad del Sinú, en Colombia. Co
 </tr>
 </table>
 
-<sub>El código es privado por ahora. Las capturas de U$Coin y MiTienda usan datos de ejemplo.</sub>
+<sub>El código es privado por ahora. Las capturas de U$Coin y MiTienda usan datos de ejemplo. Fotos en la portada de GreenVision: Alex M C y Jaroldiazc19 (CC BY-SA 4.0), Álvaro Rivas Godin y Luis Rubio-Yépez (CC BY).</sub>
 
 ## Tecnologías
 
