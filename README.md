@@ -1,47 +1,74 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Joseph Martínez, machine learning y desarrollo full stack. Al fondo, el agua real de la Ciénaga de Ayapel comparada con el pronóstico de su modelo.">
+  <img src="assets/banner-light.svg" width="100%" alt="Joseph Martínez, machine learning y full stack. Animación de una red neuronal que aprende a separar dos espirales de puntos.">
 </picture>
 
-<sub>La gráfica es real: agua visible en la Ciénaga de Ayapel desde 2019 y lo que mi modelo pronosticó un mes antes.</sub>
+<sub>Esta red neuronal es real: 2 entradas, dos capas de 6 neuronas y 1 salida. La animación muestra sus pesos mientras aprende a separar dos espirales.</sub>
 
-Estudio **Ingeniería de Sistemas** en la Universidad del Sinú, en Colombia. Construyo aplicaciones completas y ahora me estoy enfocando en **machine learning y deep learning** con Python.
+Estudio **Ingeniería de Sistemas** en la Universidad del Sinú, en Colombia. Construyo aplicaciones completas, de la base de datos a la app móvil, y ahora me enfoco en **machine learning y deep learning** con Python.
 
-## Proyecto destacado: GreenVision
+## Proyectos principales
 
-Plataforma que vigila tres humedales de Córdoba, Colombia, con imágenes satelitales, un pronóstico de agua y reportes de la comunidad.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://green-vision-amber.vercel.app"><img src="assets/greenvision-inicio.webp" width="100%" alt="Portada de GreenVision"></a>
+<h3>GreenVision</h3>
+<p>Vigila tres humedales de Córdoba, Colombia, con satélites, un pronóstico de agua y reportes de la comunidad.</p>
+<ul>
+<li>Modelo Ridge que pronostica el agua de 1 a 6 meses adelante</li>
+<li>Error medio de <b>3,13 puntos</b>, frente a 5,04 del promedio histórico y 3,20 de suponer que nada cambia</li>
+<li>Mapas con datos de Google Earth Engine</li>
+</ul>
+<p><code>scikit-learn</code> <code>FastAPI</code> <code>PostGIS</code> <code>Next.js</code></p>
+<p><a href="https://green-vision-amber.vercel.app"><b>Ver la plataforma</b></a> · <a href="https://greenvision-production-580573e3.up.railway.app/docs">API</a></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/uscoin.webp" width="100%" alt="Billetera de U$Coin con el saldo de un estudiante de ejemplo">
+<h3>U$Coin</h3>
+<p>Billetera digital para el campus de la Universidad del Sinú, con web y app móvil. En preparación para su piloto.</p>
+<ul>
+<li>Pagos con código QR en los comercios del campus</li>
+<li>Cuatro roles: estudiante, docente, comercio y administrador</li>
+<li>Avisos en tiempo real, acceso con huella y más de <b>350 pruebas</b> automáticas en el servidor</li>
+</ul>
+<p><code>FastAPI</code> <code>PostgreSQL</code> <code>Next.js</code> <code>Flutter</code></p>
+</td>
+</tr>
+</table>
 
-**[Ver la plataforma](https://green-vision-amber.vercel.app)** · [Documentación de la API](https://greenvision-production-580573e3.up.railway.app/docs)
+## Más proyectos
 
-| Portada | Pronóstico de agua |
-|---|---|
-| <a href="https://green-vision-amber.vercel.app"><img src="assets/greenvision-inicio.webp" alt="Portada de GreenVision"></a> | <img src="assets/greenvision-pronostico.webp" alt="Pronóstico de agua del Bajo Sinú con su margen de error"> |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://chorizos-pearl.vercel.app"><img src="assets/chorizos.webp" width="100%" alt="Portada de la tienda Chorizos de la Casa"></a>
+<h3>Chorizos de la Casa</h3>
+<p>Tienda en línea con pedidos, pagos y panel de administración.</p>
+<p><code>Django</code> <code>PostgreSQL</code> <code>Next.js</code></p>
+<p><a href="https://chorizos-pearl.vercel.app"><b>Ver la tienda</b></a></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/mitienda.webp" width="100%" alt="Pantalla de venta de MiTienda POS con productos de ejemplo">
+<h3>MiTienda POS</h3>
+<p>Punto de venta para Windows: inventario, caja, fiados y recibos.</p>
+<p><code>React</code> <code>TypeScript</code> <code>Tauri</code> <code>Rust</code></p>
+</td>
+</tr>
+</table>
 
-- **Modelo:** regresión Ridge que estima el agua visible de 1 a 6 meses adelante, con datos de MODIS y lluvia de CHIRPS.
-- **Resultado:** error medio de **3,13 puntos**, frente a 5,04 del promedio histórico. Se evaluó de 2019 a 2026 usando solo datos anteriores a cada año.
-- **Límite:** suponer que todo sigue igual da 3,20, así que todavía hay mucho por mejorar.
-
-`Python` `scikit-learn` `Google Earth Engine` `FastAPI` `PostGIS` `Next.js`
-
-## Otros proyectos
-
-| Proyecto | Qué es | Tecnologías |
-|---|---|---|
-| **U$Coin** | Billetera digital para el campus de la Universidad del Sinú, con web y app móvil. En piloto. | FastAPI, PostgreSQL, Next.js, Flutter |
-| **[Chorizos de la Casa](https://chorizos-pearl.vercel.app)** | Tienda en línea con pedidos, pagos y panel de administración. | Django, PostgreSQL, Next.js |
-| **MiTienda POS** | Punto de venta para Windows: inventario, caja, fiados y recibos. | React, TypeScript, Tauri, Rust |
-
-<sub>El código de estos proyectos es privado por ahora.</sub>
+<sub>El código es privado por ahora. Las capturas de U$Coin y MiTienda usan datos de ejemplo.</sub>
 
 ## Tecnologías
 
-<img src="https://skillicons.dev/icons?i=python,sklearn,fastapi,django,postgres,docker,react,nextjs,ts,flutter,tauri,git&perline=12" alt="Python, scikit-learn, FastAPI, Django, PostgreSQL, Docker, React, Next.js, TypeScript, Flutter, Tauri y Git">
+| Área | Herramientas |
+|---|---|
+| **Datos y ML** | <img src="https://skillicons.dev/icons?i=python,sklearn" height="40" alt="Python y scikit-learn"> |
+| **Servidor** | <img src="https://skillicons.dev/icons?i=fastapi,django,postgres,docker" height="40" alt="FastAPI, Django, PostgreSQL y Docker"> |
+| **Web, móvil y escritorio** | <img src="https://skillicons.dev/icons?i=react,nextjs,ts,flutter,tauri" height="40" alt="React, Next.js, TypeScript, Flutter y Tauri"> |
 
-## Formación
+## Formación y contacto
 
-- Ingeniería de Sistemas, Universidad del Sinú (en curso)
-- Certificado de IBM en IA generativa y desarrollo de aplicaciones de IA con Python
+Ingeniería de Sistemas en la Universidad del Sinú (en curso) y certificado de IBM en IA generativa y desarrollo de aplicaciones de IA con Python.
 
-## Contacto
-
-[martinezjhoseph065@gmail.com](mailto:martinezjhoseph065@gmail.com)
+**[martinezjhoseph065@gmail.com](mailto:martinezjhoseph065@gmail.com)**
