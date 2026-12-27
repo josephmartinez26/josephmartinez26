@@ -1,9 +1,9 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Joseph Martínez, machine learning y full stack. Animación de una red neuronal que aprende a separar dos espirales de puntos.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/red-neuronal-dark.svg">
+  <img src="assets/red-neuronal-light.svg" width="100%" alt="Joseph Martínez, machine learning y full stack. Animación de una red neuronal que aprende a separar dos espirales de puntos.">
 </picture>
 
-<sub>Esta red neuronal es real: 2 entradas, dos capas de 6 neuronas y 1 salida. La animación muestra sus pesos, su error y su frontera de decisión mientras aprende a separar dos espirales.</sub>
+<sub>Esta red neuronal es real y aprende a separar dos espirales. Dentro de cada neurona se ve qué zonas la activan: las primeras detectan bordes simples y las siguientes los combinan en formas más complejas.</sub>
 
 Estudio **Ingeniería de Sistemas** en la Universidad del Sinú, en Colombia. Construyo aplicaciones completas, de la base de datos a la app móvil, y ahora me enfoco en **machine learning y deep learning** con Python.
 
