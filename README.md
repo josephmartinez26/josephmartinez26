@@ -3,9 +3,15 @@
   <img src="assets/red-neuronal-light.svg" width="100%" alt="Joseph Martínez, machine learning y full stack. Animación de una red neuronal que aprende a separar dos espirales de puntos.">
 </picture>
 
-<sub>Esta red neuronal es real y aprende a separar dos espirales. Dentro de cada neurona se ve qué zonas la activan: las primeras detectan bordes simples y las siguientes los combinan en formas más complejas.</sub>
+<sub>Una red neuronal real aprendiendo a separar dos espirales. Cada círculo muestra lo que detecta esa neurona: primero bordes rectos, después curvas.</sub>
 
-Estudio **Ingeniería de Sistemas** en la Universidad del Sinú, en Colombia. Construyo aplicaciones completas, de la base de datos a la app móvil, y ahora me enfoco en **machine learning y deep learning** con Python.
+### Hola, soy Joseph 👋
+
+Estudio **Ingeniería de Sistemas** en la Universidad del Sinú, en Colombia, y me gusta convertir problemas reales en software que la gente pueda usar.
+
+He construido una plataforma que vigila humedales con satélites, una billetera digital para mi universidad y sistemas de venta para negocios, desde la base de datos hasta la web y el celular.
+
+Ahora estoy aprendiendo **machine learning y deep learning** con Python, para crear aplicaciones que también aprendan de los datos.
 
 ## Proyectos principales
 
